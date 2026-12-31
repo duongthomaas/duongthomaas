@@ -5,10 +5,11 @@
 Working as Data Enginner at the Information Lab UK.
 
 * 💼 **Experience:**
-    * **Defence Sector:** Developed Alteryx Apps for data validation/submission and built project management dashboards for a major European defence contractor.
+    * **Retail Sector:** Operates as a Data Engineer in a fast-paced retail data environment, using Snowflake, dbt, and legacy MS SQL Server to engineer end-to-end pipelines for reporting dashboards and NetSuite finance reporting.
+    * **Defence Sector:** Spent 1.5 years at Europe’s largest defence contractor, mastering large-scale organisational processes. Built advanced Tableau and Alteryx skills before transitioning to Data Engineering to design financial data pipelines, ingestion mechanisms, and data models.
     * **Sports Analytics:** Created performance analysis dashboards for Premier League football clubs and cricket coaching and S&C staff.
     * **Transport:** Analysed passenger behaviour during disruption events for rail networks.
-* 🎓 **Education:** Postgraduate studies in International Political Economy (research focused on the Environmental Governance in post-Soviet countries).
+* 🎓 **Education:** Studied quantitative research methods using R (undergraduate) and International Political Economy (postgraduate), researching UK/European political behaviour, environmental governance, and post-Soviet economies.
 * 🎵 **Hobbies:** Learning how to dj and code music
 
 ---
